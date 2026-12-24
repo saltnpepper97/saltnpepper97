@@ -34,7 +34,6 @@ If we want better computing, we have to support the people building it before th
 ### 🧰 Smaller Tools
 
 - 🔢 [pam_pinlock](https://github.com/saltnpepper97/pam_pinlock) — PIN-based authentication for Linux via PAM
-- 🖼️ [nwiv](https://github.com/saltnpepper97/nwiv) — native Wayland image viewer
 
 ---
 
