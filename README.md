@@ -26,8 +26,7 @@ If we want better computing, we have to support the people building it before th
 
 - 🪟 **[Halley](https://github.com/saltnpepper97/halley)** — spatial Wayland compositor built around infinite workspace navigation
 - 🦀 **[Stasis](https://github.com/saltnpepper97/stasis)** — lightweight, feature-rich idle manager for Wayland
-- 📜 **[RUNE](https://github.com/saltnpepper97/rune-cfg)** — configuration language for clean, expressive application config
-- 🪵 **[Eventline](https://github.com/saltnpepper97/eventline)** — an application flight recorder for Rust
+- 📜 **[Kugi](https://github.com/saltnpepper97/kugi)** — small, strict config language for system software
 
 ### 🧰 Smaller Tools
 
