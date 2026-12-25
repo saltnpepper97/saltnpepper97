@@ -25,8 +25,6 @@ If we want better computing, we have to support the people building it before th
 ## ⚙️ What I'm Building
 
 - 🪟 **[Halley](https://github.com/saltnpepper97/halley)** — spatial Wayland compositor built around infinite workspace navigation
-  - [halley-lift](https://github.com/saltnpepper97/halley-lift) — command palette for Halley
-  - [halley-ui](https://github.com/saltnpepper97/halley-ui) — UI toolkit for building Halley apps, powered by Taffy
 - 🦀 **[Stasis](https://github.com/saltnpepper97/stasis)** — lightweight, feature-rich idle manager for Wayland
 - 📜 **[RUNE](https://github.com/saltnpepper97/rune-cfg)** — configuration language for clean, expressive application config
 - 🪵 **[Eventline](https://github.com/saltnpepper97/eventline)** — an application flight recorder for Rust
